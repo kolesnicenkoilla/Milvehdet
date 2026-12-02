@@ -1,0 +1,55 @@
+# =====================================================================
+# AVW — кореневий .gitignore
+# Усе, що не є вихідним кодом програми, у git не потрапляє.
+# =====================================================================
+
+# --- Робоча папка документації/звітів агента (не для git) ---
+/docs/
+
+# --- Python (Windows-частина, PyQt6) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# --- Збірка та дистрибутиви (спільно для Python і Android) ---
+build/
+dist/
+out/
+*.log
+
+# --- Android / Gradle / NDK ---
+.gradle/
+local.properties
+.cxx/
+.externalNativeBuild/
+*.iml
+*.apk
+*.aab
+*.ap_
+captures/
+
+# --- IDE (Android Studio / VS Code / PyCharm) ---
+.idea/
+.vscode/
+*.iws
+*.ipr
+
+# --- Операційна система ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/

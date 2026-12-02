@@ -1,0 +1,25 @@
+{
+  "data": [
+    "data/unified/mar20",
+    "data/unified/uav"
+  ],
+  "epochs": 2,
+  "imgsz": 640,
+  "batch": 8,
+  "lr": 0.001,
+  "wd": 0.05,
+  "size": "s",
+  "warmup": 5,
+  "close_mosaic": 15,
+  "patience": 35,
+  "eval_every": 2,
+  "mosaic": 0.5,
+  "degrees": 180.0,
+  "crop": 0.3,
+  "workers": 2,
+  "device": "cpu",
+  "name": "test_p2",
+  "out_root": "results",
+  "resume": "",
+  "seed": 0
+}
