@@ -40,11 +40,6 @@ results/               логи, ваги, графіки, метрики
 | 4 | Спеціальний | MAR20: E-3, E-8, P-3C |
 | 5 | Танк | UAV Military Object Detection (Mendeley), клас `tank` |
 
-## Запуск у Google Colab (рекомендовано)
-
-1. Скопіюйте папку проєкту на Google Drive у `MyDrive/milvehdet`.
-2. Відкрийте `train_colab.ipynb` у Colab, увімкніть GPU і виконайте комірки по черзі.
-3. Останньою коміркою завантажте `results_for_report.zip`.
 
 ## Локальний запуск
 
